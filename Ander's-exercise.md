@@ -1,9 +1,10 @@
-`
 '''print('ander awesome')
 '''
 #a = type('s')
 #print(a)
-'''with open ('2a.txt') as a:
+'''
+***
+with open ('2a.txt') as a:
     b = a.readlines()
     if 
     print(b)'''
@@ -30,4 +31,5 @@ if C == int :
         print('第', A ,'組')
 else :
     print('NG')
-`
+
+***
